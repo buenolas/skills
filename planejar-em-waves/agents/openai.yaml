@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planejar em Waves"
+  short_description: "Planeje entregas em tickets e waves"
+  default_prompt: "Use $planejar-em-waves para planejar esta mudança em tickets, dependências e waves; não implemente antes da minha aprovação."

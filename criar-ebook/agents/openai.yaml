@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criar E-book Premium"
+  short_description: "Cria e-books premium, visuais e acionáveis"
+  default_prompt: "Use $criar-ebook para criar um e-book premium completo sobre o meu tema."
