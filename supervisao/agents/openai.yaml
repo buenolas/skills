@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supervisão"
+  short_description: "Coordena delegação, revisão e retrabalho"
+  default_prompt: "Use $supervisao para delegar, revisar e coordenar retrabalho."

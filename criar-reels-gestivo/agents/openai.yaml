@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criar Reels do Gestivo"
+  short_description: "Crie Reels em cartoon 3D com roteiro e locução"
+  default_prompt: "Use $criar-reels-gestivo para planejar um Reel do Gestivo e montar o vídeo narrado depois da minha aprovação."
