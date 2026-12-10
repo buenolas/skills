@@ -1,0 +1,5 @@
+interface:
+  display_name: "Biblioteca UGC"
+  short_description: "Organiza trabalhos UGC em painel HTML interno"
+  default_prompt: "Configure minha biblioteca UGC. Confira os arquivos existentes e depois me pergunte, uma pergunta por vez, os dados do perfil que ainda faltam."
+

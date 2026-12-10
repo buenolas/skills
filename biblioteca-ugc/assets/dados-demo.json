@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-10",
+  "profile": {
+    "display_name": "Nina Rocha",
+    "handle": "@ninarocha.ugc",
+    "bio": "Vídeos UGC com linguagem natural para marcas de beleza, casa e lifestyle.",
+    "niches": ["Beleza", "Casa", "Lifestyle"],
+    "formats": ["Unboxing", "Rotina", "Depoimento", "Demonstração"],
+    "visual_identity": {
+      "colors": ["#23473d", "#df876d", "#f0c77b"],
+      "style": "editorial quente provisório",
+      "asset_status": "ilustração fictícia de demonstração"
+    },
+    "panel_preferences": {"filters": ["niche", "format"], "sort": "recent"},
+    "confidentiality": {"store_brands": false, "store_metrics": false, "demo_data": true}
+  },
+  "works": [
+    {"id":"demo-001","title":"Primeiro contato com o produto","niche":"Beleza","format":"Unboxing","summary":"Apresentação espontânea e detalhes da embalagem.","url":"","brand":"","product":"","tags":["skincare","unboxing"],"demo":true},
+    {"id":"demo-002","title":"Skincare de manhã","niche":"Beleza","format":"Rotina","summary":"Produto inserido em uma rotina simples e real.","url":"","brand":"","product":"","tags":["skincare","rotina"],"demo":true},
+    {"id":"demo-003","title":"Achados para organizar","niche":"Casa","format":"Unboxing","summary":"Unboxing com foco em uso, tamanho e acabamento.","url":"","brand":"","product":"","tags":["organização","recebidos"],"demo":true},
+    {"id":"demo-004","title":"Experiência em primeira pessoa","niche":"Lifestyle","format":"Depoimento","summary":"Um relato curto com linguagem de conversa.","url":"","brand":"","product":"","tags":["depoimento"],"demo":true},
+    {"id":"demo-005","title":"Teste de protetor solar","niche":"Beleza","format":"Depoimento","summary":"Impressões após o uso, sem promessas de resultado.","url":"","brand":"","product":"","tags":["protetor solar"],"demo":true},
+    {"id":"demo-006","title":"Um detalhe que facilita a rotina","niche":"Casa","format":"Rotina","summary":"Demonstração contextualizada no dia a dia.","url":"","brand":"","product":"","tags":["casa","rotina"],"demo":true}
+  ]
+}
+
