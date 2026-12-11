@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proposta comercial Bubas"
+  short_description: "Gera proposta Bubas de uma página após coletar condições"
+  default_prompt: "Quero criar uma proposta comercial da Bubas Software."
